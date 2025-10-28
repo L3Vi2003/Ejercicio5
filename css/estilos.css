@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #808080;
+  font-family: Arial, sans-serif;
+}
+
+.contenedor {
+  display: flex;
+  width: 80%;
+  height: 80vh;
+  background-color: white;
+}
+
+.izquierda {
+  flex: 2;
+  background-color: #00796b;
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.derecha {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.derecha-alta {
+  flex: 1;
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.derecha-baja {
+  flex: 1;
+  background-color: white;
+  padding: 10px;
+  font-size: 14px;
+}
